@@ -4,7 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>E-Library UNM | Login</title>
+    <link rel="icon" type="image/png" href="{{ asset('assets/custom/logo-tni.png') }}">
+    <title>E-Library Kompleks TNI | Login</title>
     <!-- Tell the browser to be responsive to screen width -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -28,8 +29,8 @@
 <body class="hold-transition login-page">
     <div class="login-box">
         <div class="login-logo fade-up">
-            <div class="logo-icon"><i class="fas fa-book-reader"></i></div>
-            E-LIBRARY <b>UNM</b>
+            <img src="{{ asset('assets/custom/logo-tni.png') }}" alt="Logo TNI" class="logo-tni">
+            E-LIBRARY<br><b>KOMPLEKS TNI</b>
         </div>
         <!-- /.login-logo -->
         <div class="card fade-up">

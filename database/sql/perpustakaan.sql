@@ -1,6 +1,6 @@
 -- =====================================================================
 --  Database  : perpustakaan
---  Aplikasi  : E-Library UNM (Modul Web Programming - Laravel 11)
+--  Aplikasi  : E-Library Kompleks TNI (Modul Web Programming - Laravel 11)
 --  Isi       : struktur seluruh tabel sesuai file migration modul
 --              + 1 user admin (sama dengan UserSeeder)
 --  Login     : admin@example.com / password

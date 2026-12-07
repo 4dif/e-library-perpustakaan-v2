@@ -9,7 +9,7 @@
             <div class="row align-items-center">
                 <div class="col-lg-7 fade-up">
                     <h2>Temukan buku favoritmu,<br>booking dari mana saja.</h2>
-                    <p class="mb-3" style="opacity:.9">Cari koleksi Perpustakaan Universitas Nusa Mandiri, masukkan ke keranjang,
+                    <p class="mb-3" style="opacity:.9">Cari koleksi Perpustakaan Kompleks TNI, masukkan ke keranjang,
                         lalu ambil bukunya di perpustakaan dalam 1x24 jam.</p>
                     <div>
                         <span class="hero-stat"><b>{{ number_format($statKatalog['judul'], 0, ',', '.') }}</b>Judul Buku</span>

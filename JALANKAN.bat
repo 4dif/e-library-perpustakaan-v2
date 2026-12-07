@@ -1,12 +1,12 @@
 @echo off
 setlocal EnableExtensions EnableDelayedExpansion
-title E-Library UNM - Menjalankan aplikasi
+title E-Library Kompleks TNI - Menjalankan aplikasi
 cd /d "%~dp0"
 set "MODE_RESET=0"
 if /i "%~1"=="reset" set "MODE_RESET=1"
 
 echo ==========================================================
-echo   E-LIBRARY UNM  -  Klik sekali, langsung jalan
+echo   E-LIBRARY KOMPLEKS TNI  -  Klik sekali, langsung jalan
 echo ==========================================================
 echo.
 

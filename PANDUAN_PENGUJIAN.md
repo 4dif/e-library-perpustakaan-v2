@@ -1,4 +1,4 @@
-# Panduan Pengujian — E-Library UNM
+# Panduan Pengujian — E-Library Kompleks TNI
 
 Dokumen ini memetakan **tiga kelompok fitur Final Project** ke fitur di aplikasi, lengkap dengan langkah uji
 dan hasil yang diharapkan.
@@ -40,7 +40,7 @@ Data demo berisi 6 kategori, 16 buku bercover (1 stok habis), 8 transaksi pinjam
 | 1.9 | Proteksi data member lain | Login budi, buka `/member/data-keranjang/{id siti}` | Error 403 |
 | 1.10 | Ubah profil | Menu profil → *Klik untuk Ubah Profil* → ganti nama & foto (> 1 MB untuk uji validasi) | Foto > 1 MB ditolak; foto valid tersimpan & tampil di navbar |
 | 1.11 | Ganti password | Menu → Ganti Password, isi password saat ini salah | "Gagal, password saat ini salah"; jika benar → berhasil, login ulang dengan password baru |
-| 1.12 | Kartu anggota | Member: menu profil → Kartu Anggota | PDF kartu berisi foto, nama, nomor UNM-xxxxxx |
+| 1.12 | Kartu anggota | Member: menu profil → Kartu Anggota | PDF kartu berisi foto, nama, nomor TNI-xxxxxx |
 | 1.13 | Logout | Menu → Logout | Kembali ke katalog, pesan "Anda telah logout." |
 
 ## 02 · Manajemen Data Master (Admin)

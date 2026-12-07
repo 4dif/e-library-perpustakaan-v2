@@ -1,8 +1,8 @@
 <!-- Brand Logo -->
 <a href="{{ route('admin.dashboard') }}" class="brand-link">
-    <img src="{{ asset('assets/dist/img/AdminLTELogo.png') }}" alt="AdminLTE Logo"
-        class="brand-image img-circle elevation-3" style="opacity: .8">
-    <span class="brand-text font-weight-light">E-Library UNM</span>
+    <img src="{{ asset('assets/custom/logo-tni.png') }}" alt="Logo TNI"
+        class="brand-image" style="opacity: 1">
+    <span class="brand-text font-weight-light">E-Library <b>Kompleks TNI</b></span>
 </a>
 
 <!-- Sidebar -->

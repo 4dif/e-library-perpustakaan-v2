@@ -7,6 +7,8 @@
     <style>
         body { font-family: DejaVu Sans, sans-serif; font-size: 10px; color: #222; }
         .kop { border-bottom: 3px solid #4f46e5; padding-bottom: 8px; margin-bottom: 12px; }
+        .kop .logo { float: left; width: 52px; margin-right: 10px; }
+        .kop:after { content: ""; display: block; clear: both; }
         .kop h2 { margin: 0; color: #4f46e5; font-size: 18px; }
         .kop p { margin: 2px 0 0; color: #555; }
         .ringkasan { width: 100%; border-collapse: separate; border-spacing: 6px; margin-bottom: 10px; }
@@ -23,8 +25,9 @@
 
 <body>
     <div class="kop">
-        <h2>E-LIBRARY UNM &mdash; Laporan Sirkulasi Perpustakaan</h2>
-        <p>Universitas Nusa Mandiri &middot; Fakultas Teknologi Informasi</p>
+        <img src="{{ public_path('assets/custom/logo-tni.png') }}" class="logo">
+        <h2>E-LIBRARY KOMPLEKS TNI &mdash; Laporan Sirkulasi Perpustakaan</h2>
+        <p>Perpustakaan Kompleks TNI</p>
         <p>Periode: {{ $mulai->format('d-m-Y') }} s/d {{ $akhir->format('d-m-Y') }} &middot; Dicetak: {{ now()->format('d-m-Y H:i') }}</p>
     </div>
 

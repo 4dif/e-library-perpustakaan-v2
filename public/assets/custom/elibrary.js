@@ -1,5 +1,5 @@
 /* =====================================================================
-   E-LIBRARY UNM - Script Tambahan (FITUR TAMBAHAN)
+   E-LIBRARY KOMPLEKS TNI - Script Tambahan (FITUR TAMBAHAN)
    Tidak mengubah script asli, hanya menambah perilaku.
    ===================================================================== */
 (function () {

@@ -1,5 +1,5 @@
 /* =====================================================================
-   E-LIBRARY UNM - Tema Tambahan (FITUR TAMBAHAN)
+   E-LIBRARY KOMPLEKS TNI - Tema Tambahan (FITUR TAMBAHAN)
    ===================================================================== */
 :root {
     --el-primary: #4f46e5;
@@ -159,3 +159,8 @@ body { font-family: 'Poppins', 'Source Sans Pro', sans-serif; }
 .legend-kategori .nilai { font-weight: 600; color: #111827; }
 body.dark-mode .legend-kategori .nama, body.dark-mode .legend-kategori .nilai, body.dark-mode .chart-ringkas { color: #e5e7eb; }
 body.dark-mode .legend-kategori li { border-bottom-color: rgba(255,255,255,.08); }
+
+/* Logo Kompleks TNI */
+.login-page .login-logo .logo-tni { display: block; width: 90px; height: auto; margin: 0 auto 12px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.25)); }
+.member-navbar .navbar-logo-tni { height: 32px; width: auto; vertical-align: middle; }
+.main-sidebar .brand-link .brand-image { max-height: 34px; width: auto; border-radius: 0; }

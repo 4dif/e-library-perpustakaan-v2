@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# E-Library UNM - jalankan dengan satu perintah (macOS / Linux):  ./jalankan.sh
+# E-Library Kompleks TNI - jalankan dengan satu perintah (macOS / Linux):  ./jalankan.sh
 set -e
 cd "$(dirname "$0")"
 
